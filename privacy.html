@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MegaDev Privacy Policy</title>
+<meta name="description" content="How MegaDev handles your code and data: everything stays on your phone, no account, no ads or tracking. The only internet use is update checks and downloads you ask for.">
+<link rel="canonical" href="https://megamind2999.github.io/MegaDevApk/privacy.html">
+<link rel="icon" href="icon.png">
+<meta name="theme-color" content="#0b0a16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="stars" aria-hidden="true"></div>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="34" height="34">MegaDev</a>
+    <nav class="links"><a href="./#features">Features</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <a class="btn" href="https://github.com/MegaMind2999/MegaDevApk/releases/latest/download/MegaDev.apk">Download</a>
+  </div>
+</header>
+<main class="wrap">
+<div class="doc">
+<header>
+  <span class="eyebrow">MegaDev</span>
+  <h1>Privacy Policy</h1>
+  <p>Last updated: December 1, 2026</p>
+</header>
+<article>
+<p>MegaDev is an Android code editor that edits and runs code on your own device. It has no accounts, no ads, no analytics and no server of its own. This page explains what data the app handles and where it goes.</p>
+
+<h2>Your code and files</h2>
+<p>MegaDev opens, edits and saves the folders and files you choose, on your device. It keeps a list of your open workspaces, recent and starred files, a local history of saved versions (which you can clear in Settings › Storage), and the settings you pick. None of this is sent to the developer or to any cloud service.</p>
+
+<h2>Running code</h2>
+<p>Code you run executes on your device, either inside MegaDev with a built-in runtime you downloaded, or in the Termux app if you set it up. Programs you write can of course use the network themselves; that is up to your code. Local previews, the notebook kernel, the debugger and the Termux shell connection use addresses on your own device (127.0.0.1) with a random key, so other devices can't reach them. If you switch on "Servers on the local network", servers you start can be reached by devices on your Wi-Fi.</p>
+
+<h2>Termux</h2>
+<p>When you allow it, MegaDev sends commands to the Termux app on your device (com.termux.permission.RUN_COMMAND) to run your code, open Termux shell tabs, run git and install packages you ask for, and it can open Termux's home folder through Android's file picker after you grant it. Termux is a separate app with its own privacy practices.</p>
+
+<h2>When MegaDev uses the internet</h2>
+<ul>
+  <li><b>Update check</b>: once a day (you can turn this off), and when you tap "Check for updates", MegaDev asks GitHub for the latest release and downloads it from GitHub if there is one.</li>
+  <li><b>Built-in runtimes</b>: only when you tap Download, the runtime is downloaded from MegaDev's GitHub releases and checked before it installs.</li>
+  <li><b>Python packages screen</b>: looks up package details on pypi.org when you search there.</li>
+  <li><b>Other apps by us</b>: downloads MegaShare, MegaDo or MegaDL from GitHub only when you tap Install.</li>
+</ul>
+<p>No personal data is sent with these requests. Everything else that reaches the internet happens only because you do it: pages you open in the Browser tab, requests you send with the HTTP client, pip, npm or gem installs, git pushes and pulls, and your own programs.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><b>All files access / storage</b>: to open, edit and save the folders you choose anywhere on your device.</li>
+  <li><b>Run commands in Termux</b>: to run code, shells and git in Termux when you use Termux integration.</li>
+  <li><b>Internet and network state</b>: for the update check, runtime downloads, the Browser tab and your own programs.</li>
+  <li><b>Notifications and foreground service</b>: to keep terminals and running programs alive in the background and show "Stop all", like Termux does.</li>
+  <li><b>Install apps</b>: to install MegaDev's own updates, and the sibling apps when you tap Install.</li>
+  <li><b>Automations</b> (only when you use them): start after restart, exact alarms, vibrate and Wi-Fi state, so scripts run at the time or event you chose. Location is asked only if an automation waits for a Wi-Fi network by name, because Android needs it to read the network name; MegaDev does not use or record your location.</li>
+</ul>
+
+<h2>Browser tab</h2>
+<p>The Browser tab works like a normal browser and keeps its history, cookies and site data on your device. You can clear them in the browser menu. Searches go to the search engine you choose (DuckDuckGo by default).</p>
+
+<h2>Children</h2>
+<p>MegaDev is a general developer tool and is not directed at children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: <a href="https://github.com/MegaMind2999/MegaDevApk/issues">open an issue on GitHub</a>.</p>
+</article>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="28" height="28">MegaDev</a>
+    <span>© <span class="year">2026</span> MegaMind</span><script>document.querySelectorAll('.year').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="https://megamind2999.github.io/MegaShareApk/">MegaShare</a>
+      <a href="https://megamind2999.github.io/MegaDoApk/">MegaDo</a>
+      <a href="https://megamind2999.github.io/MegaDLAPK/">MegaDL</a>
+      <a href="https://github.com/MegaMind2999/MegaDevApk/releases">Releases</a>
+      <a href="https://github.com/MegaMind2999/MegaDevApk/issues">Report a problem</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

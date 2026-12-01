@@ -1,0 +1,95 @@
+# MegaDev: full details
+
+> Free code editor and IDE for Android phones and tablets. Edit code in tabs with syntax colours for about 50 languages, and run it with Termux or with built-in runtimes downloaded inside the app. A front end for Termux (Termux bash tabs, Run, git, Termux home), plus live web preview, a browser with DevTools, debugger, Jupyter notebooks, SQLite viewer, HTTP client and a developer toolbox.
+
+- Website: https://megamind2999.github.io/MegaDevApk/
+- Latest APK (direct link, always the newest version): https://github.com/MegaMind2999/MegaDevApk/releases/latest/download/MegaDev.apk
+- Releases: https://github.com/MegaMind2999/MegaDevApk/releases
+- Support: https://github.com/MegaMind2999/MegaDevApk/issues
+- Developer: MegaMind. Price: free (no ads, no subscriptions, no in-app purchases, no analytics).
+- Requirements: Android 7.0 or newer. Built-in runtimes need a 64-bit ARM device (Python also x86_64); Termux works on any device it supports.
+- Not on Google Play: it is published as an APK on its website and GitHub releases.
+- Formerly MegaPad. MegaDev is a new app (package com.megamind.megadev): install MegaDev, reopen your folders, uninstall MegaPad.
+
+## Editor
+
+- Folders open as workspace tabs; files open as tabs inside them; everything is restored on restart.
+- File tree drawer (Ctrl+B): create, rename, move, delete, hidden files, starred files, pinned folders (also in the app icon's long-press menu).
+- Syntax colours from TextMate grammars for about 50 languages, including C, C++, C#, CSS/SCSS/LESS, Dart, Dockerfile, Go, HTML, Java, JavaScript/JSX, TypeScript/TSX, JSON, Kotlin, LaTeX, Lua, Makefile, Markdown, PHP, PowerShell, Python, R, Ruby, Rust, Shell, SQL, Swift, TOML, XML, YAML and Zig.
+- Find and replace with regex, Go to line, Quick Open (Ctrl+P), command palette (Ctrl+Shift+P), search and replace in files with include/exclude filters, Go to symbol.
+- Suggestions while typing (project words, symbols, keywords, snippets), 163 snippets in 13 languages, 13 new-file templates, Emmet for HTML/CSS/JSX/Vue/PHP.
+- Extra keys row above the soft keyboard; hardware keyboard shortcuts (Ctrl+S, Ctrl+W, Ctrl+F/H/G, Ctrl+Shift+F/O/I, Ctrl+`, F5 and more).
+- Split view, diff (with saved file or another file, copy as patch), local history of saves with restore.
+- Format document and optional format on save (Black, Prettier, clang-format through Termux or built-in Python; JSON formatted by MegaDev).
+- JSON validation as you type and a JSON tree view; CSV/TSV coloured columns and an editable table view.
+- Compiler and runtime errors from clang/gcc, Rust and Python tracebacks underlined in the code.
+- Encodings, line endings and BOM kept; autosave and crash recovery.
+- Hex viewer and editor, code screenshot (share a snippet as an image), regex tester.
+- Toolbox with 26 tools: Base64/Base32, hex, URL and query strings, JWT, hashes and HMAC, UUID/ULID/NanoID, Unix time, number bases, colours and contrast, case and slug, HTML entities, escapes, line tools, lorem ipsum, JSON↔YAML, JSON to types, cron, passwords.
+- Processes and ports: what MegaDev started, with CPU and memory, listening ports, stop or open in the browser.
+
+## Running code
+
+- Run button, F5 or Ctrl+R. Language detection by extension and shebang; projects with package.json scripts, Makefile, CMakeLists.txt, Cargo.toml and go.mod; run configurations in .megadev/run.json; arguments and input remembered per file.
+- Console with input, Stop and colours. When a program prints a local address, the page opens beside the code and reloads on save; Node and Python servers restart on save.
+- Runner choice: Automatic (Termux when it has the language, otherwise the built-in runtime), Termux, Built-in, or Ask each time; per-language overrides.
+- HTML and Markdown preview (live or on save, KaTeX math, save as PDF). LaTeX compiles to PDF with Termux or the built-in Tectonic runtime, shown in MegaDev's PDF viewer.
+- GUI programs (tkinter, pygame, Swing) show in a Display tab through Termux's VNC server (tigervnc) or MegaDev's X11 display runtime. No OpenGL and no sound.
+
+## Termux integration (MegaDev as a Termux front end)
+
+- MegaDev talks to the official Termux app with Termux's RUN_COMMAND interface. Setup: install Termux from F-Droid or GitHub, tap "Allow running commands" in Settings › Running code › Runtimes, and paste the one-line setup into Termux once: termux-setup-storage; mkdir -p ~/.termux && echo 'allow-external-apps=true' >> ~/.termux/termux.properties && termux-reload-settings
+- Run in Termux: output streams into MegaDev's console with input and Stop; or open a full interactive Termux session.
+- Termux shell tabs: with Settings › Features › Terminal page on, "New tab" offers "Termux shell" (Termux's bash, pkg, ~/.bashrc, installed packages) and "MegaDev shell". Install util-linux in Termux for a full pty that resizes.
+- Termux home: opens Termux's private home folder (/data/data/com.termux/files/home) as a normal MegaDev project, through Android's folder picker.
+- Missing language: MegaDev offers to send the pkg install command to Termux, or to download the built-in runtime.
+- Git: the Source control screen (status, diffs, stage, commit, amend, push, pull, fetch, branches, clone, create repository) runs Termux's git; install it with pkg install git.
+- Languages through Termux: Python, JavaScript (Node.js), TypeScript, C, C++, Rust, Go, Java, Kotlin, Ruby, PHP, Perl, Lua, Shell, Dart, R, Zig, Nim, Haskell, C#, LaTeX.
+- Termux only sees shared storage, so projects run with Termux should be in shared storage (the default, Internal storage/DCIM/MegaDev).
+- Termux is an independent project; MegaDev is not affiliated with it.
+
+## Built-in runtimes (no Termux needed)
+
+Downloaded from MegaDev's GitHub releases only when you tap Download, checked with SHA-256, removable any time. 64-bit ARM; Python also x86_64.
+
+- Python 3.14 (pip, REPL, packages screen) about 11 MB
+- Node.js 24 LTS (npm, npx, corepack) about 40 MB
+- C/C++ with Clang 21 (up to C++23, libc++, lld) about 56 MB
+- Java (OpenJDK 21: java, javac, jar, jshell) about 71 MB
+- PHP 8.5 (CLI, php -S, PDO SQLite) about 32 MB
+- Ruby 4.0 (irb, gem, bundler) about 18 MB
+- Lua 5.4 about 1.5 MB
+- Build tools (make, CMake 4.5, ninja, pkg-config) about 38 MB
+- LaTeX (Tectonic 0.17) about 24 MB
+- X11 display about 18 MB; Tk (tkinter) about 11 MB; SDL2 + pygame-ce about 15 MB
+- Always available without downloads: HTML and Markdown preview, shell scripts (Android's sh).
+
+## Other tools
+
+- Debugger for Python and Node.js: breakpoints (with condition, hit count, log message), continue, step over/into/out, restart, variables with set value, watch expressions, call stack.
+- Jupyter notebooks (.ipynb) with the built-in Python: run cell, run all, interrupt, restart, markdown cells, rich output, matplotlib, input(), !commands, %pip.
+- SQLite viewer: data with paging, structure (columns, keys, foreign keys, SQL), SQL tab with results and charts; read-only until "Allow changes".
+- HTTP client: .http/.rest files (VS Code REST Client / JetBrains format), environments, variables, chaining, cURL import/export, response view and history.
+- Browser tab: tabs, address bar with search, local servers list, desktop mode, view source, downloads, DevTools with Network (copy as cURL), Console and Elements/Resources/Sources (Eruda).
+- Terminal: bottom-panel terminals in the editor and a full-screen terminal page; 15 colour themes, backgrounds, fonts (including your own), pinch zoom, cursor styles; a notification keeps sessions alive with "Stop all".
+- Automations (beta, off by default): run a script every N minutes, daily at a time, when Wi-Fi connects or disconnects, when the charger is plugged or unplugged, after restart, when text is shared to MegaDev, or when files in a folder change; conditions (Wi-Fi, charging, battery); notify, toast, vibrate, clipboard and open helpers for Python, JavaScript and shell.
+- 34 examples (8 full projects such as a PHP task app, a Node.js live message board and a Python expense tracker with SQLite, a portfolio website and tkinter/Swing apps, plus 26 single programs).
+
+## Look and feel
+
+- Light, dark and AMOLED themes; 16 accent colors with matching launcher icons; 10 animated backgrounds (paused in battery saver and never behind the editor); App size setting.
+- Phone layout with a floating bottom bar; tablet layout with a side rail, file tree beside the editor and the preview beside the code.
+- Feature switches (Termux integration, built-in runtimes, automations, git, browser, terminal page): off means hidden and idle.
+
+## Updates and privacy
+
+- In-app updates from GitHub releases: checked once a day (can be turned off), installed automatically on unmetered networks (silently on Android 12+), never while code is running.
+- No account, no analytics, no MegaDev server. Network use: update check, runtime downloads you tap, PyPI lookups on the packages screen, and what you do yourself.
+
+## FAQ
+
+- Is MegaDev free? Yes, with no ads, subscriptions or in-app purchases.
+- Do I need Termux? No. Built-in runtimes cover Python, Node.js, C/C++, Java, PHP, Ruby and Lua. Termux adds every other language and tool, plus Termux shell tabs and git.
+- Does it work offline? Yes, once the runtimes you need are downloaded; editing never needs the internet.
+- Can it replace a laptop for web development? For many projects: write HTML/CSS/JS, run Node, PHP or Python servers, preview beside the code, inspect with DevTools and commit with git, all on the phone or tablet.
+- Limits: no language servers yet (suggestions are word, symbol and snippet based); GUI windows have no OpenGL or sound; built-in runtimes need 64-bit ARM (Python also x86_64).

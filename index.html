@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MegaDev: Code editor for Android with Termux built in (free APK)</title>
+<meta name="description" content="MegaDev is a free code editor and IDE for Android phones and tablets. Open folders as tabs, edit with syntax colours for about 50 languages, and run code with Termux or with built-in Python, Node.js, C/C++, Java, PHP, Ruby and Lua. A Termux shell, pkg and git right inside the app, live web preview, a browser with DevTools, debugger, Jupyter notebooks, SQLite viewer and more. Download the free APK.">
+<meta name="keywords" content="MegaDev, code editor for Android, Android IDE, programming on Android, Termux editor, Termux GUI, Termux front end, run Python on Android, Node.js on Android, C++ compiler Android, Java on Android, PHP on Android, Jupyter notebook Android, SQLite viewer Android, HTML editor Android, web development on phone, code on phone, mobile IDE, Acode alternative, VS Code for Android, git client Android, Python debugger Android, MegaPad">
+<link rel="canonical" href="https://megamind2999.github.io/MegaDevApk/">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#0b0a16">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="MegaMind">
+<meta name="application-name" content="MegaDev">
+<link rel="alternate" type="text/plain" title="MegaDev for AI agents (llms.txt)" href="llms.txt">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MegaDev">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="MegaDev: a real code editor for Android, with Termux built in">
+<meta property="og:description" content="Free Android code editor: folders as tabs, about 50 languages, run with Termux or built-in Python, Node.js, C/C++, Java and more. Termux shell, git, live preview, DevTools, debugger, notebooks and SQLite viewer.">
+<meta property="og:url" content="https://megamind2999.github.io/MegaDevApk/">
+<meta property="og:image" content="https://megamind2999.github.io/MegaDevApk/icon.png">
+<meta property="og:image:alt" content="MegaDev app icon">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MegaDev: a real code editor for Android, with Termux built in">
+<meta name="twitter:description" content="Free Android code editor: edit and run code with Termux or built-in runtimes, a Termux shell and git inside the app, live preview, DevTools, debugger and notebooks.">
+<meta name="twitter:image" content="https://megamind2999.github.io/MegaDevApk/icon.png">
+
+<!-- Tells Google and AI agents what MegaDev is (app, features, screenshots, price, download). The FAQPage block below must match the FAQ section word for word: update both together. -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://megamind2999.github.io/MegaDevApk/#app",
+   "name": "MegaDev",
+   "alternateName": ["MegaDev APK", "MegaPad"],
+   "description": "Free code editor and IDE for Android phones and tablets. Open folders as workspace tabs and files as tabs, edit with syntax colours for about 50 languages, and run code through Termux or through built-in runtimes downloaded inside the app (Python, Node.js, C/C++ with Clang, Java, PHP, Ruby, Lua, build tools, LaTeX). Works as a front end for Termux: Termux shell tabs with bash and pkg, git, Termux's home folder as a project and Run that streams Termux output into MegaDev. Also live web preview, a browser with DevTools, a Python and Node.js debugger, Jupyter notebooks, a SQLite viewer, an HTTP client and a developer toolbox.",
+   "applicationCategory": "DeveloperApplication",
+   "applicationSubCategory": "Code editor",
+   "operatingSystem": "Android 7.0 or later",
+   "softwareVersion": "2.4.0",
+   "isAccessibleForFree": true,
+   "url": "https://megamind2999.github.io/MegaDevApk/",
+   "downloadUrl": "https://github.com/MegaMind2999/MegaDevApk/releases/latest/download/MegaDev.apk",
+   "installUrl": "https://github.com/MegaMind2999/MegaDevApk/releases/latest",
+   "releaseNotes": "https://github.com/MegaMind2999/MegaDevApk/releases",
+   "image": "https://megamind2999.github.io/MegaDevApk/icon.png",
+   "screenshot": [
+    {"@type": "ImageObject", "url": "https://megamind2999.github.io/MegaDevApk/screenshots/editor.jpg", "caption": "The editor with syntax colours"},
+    {"@type": "ImageObject", "url": "https://megamind2999.github.io/MegaDevApk/screenshots/run.jpg", "caption": "A Python web server run with Termux and its live preview"},
+    {"@type": "ImageObject", "url": "https://megamind2999.github.io/MegaDevApk/screenshots/termux.jpg", "caption": "A Termux shell tab inside MegaDev"},
+    {"@type": "ImageObject", "url": "https://megamind2999.github.io/MegaDevApk/screenshots/runtimes.jpg", "caption": "Termux setup and built-in runtimes"},
+    {"@type": "ImageObject", "url": "https://megamind2999.github.io/MegaDevApk/screenshots/notebook.jpg", "caption": "A Jupyter notebook"},
+    {"@type": "ImageObject", "url": "https://megamind2999.github.io/MegaDevApk/screenshots/debugger.jpg", "caption": "The Python debugger"},
+    {"@type": "ImageObject", "url": "https://megamind2999.github.io/MegaDevApk/screenshots/devtools.jpg", "caption": "Browser with DevTools"},
+    {"@type": "ImageObject", "url": "https://megamind2999.github.io/MegaDevApk/screenshots/tablet.jpg", "caption": "Tablet layout: files, code and live preview side by side"}
+   ],
+   "featureList": [
+    "Folders as workspace tabs, files as tabs, everything restored on restart",
+    "Syntax colours for about 50 languages, find and replace with regex, search in files, Quick Open, command palette, Go to symbol",
+    "Suggestions, 163 snippets, 13 file templates and Emmet for HTML and CSS",
+    "Run code with Termux or with built-in runtimes: Python, Node.js, C/C++ (Clang), Java, PHP, Ruby, Lua, make/CMake, LaTeX",
+    "Termux front end: Termux bash tabs with pkg, Termux's home folder as a project, git through Termux",
+    "Live preview for web servers, HTML and Markdown, with reload on save",
+    "Browser tab with DevTools: Network, Console and Elements",
+    "Debugger for Python and Node.js with breakpoints, variables, watch and call stack",
+    "Jupyter notebooks with the built-in Python",
+    "SQLite viewer with data, structure, SQL and charts",
+    "HTTP client for .http files, hex editor, 26-tool developer toolbox, regex tester, processes and ports",
+    "Split view, diff, local history, format document, code screenshots",
+    "Built-in terminal with an extra keys row, 15 colour themes and Termux or MegaDev shell tabs",
+    "Automations: run scripts on a schedule or when Wi-Fi, charging or shared text happens (beta)",
+    "34 example programs and projects, phone and tablet layouts, hardware keyboard shortcuts",
+    "Light, dark and AMOLED themes, 16 accent colors with matching app icons, 10 animated backgrounds"
+   ],
+   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+   "author": {"@id": "https://megamind2999.github.io/MegaDevApk/#author"},
+   "publisher": {"@id": "https://megamind2999.github.io/MegaDevApk/#author"}
+  },
+  {
+   "@type": "Person",
+   "@id": "https://megamind2999.github.io/MegaDevApk/#author",
+   "name": "MegaMind",
+   "url": "https://github.com/MegaMind2999"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://megamind2999.github.io/MegaDevApk/#website",
+   "name": "MegaDev",
+   "url": "https://megamind2999.github.io/MegaDevApk/",
+   "inLanguage": "en",
+   "publisher": {"@id": "https://megamind2999.github.io/MegaDevApk/#author"},
+   "about": {"@id": "https://megamind2999.github.io/MegaDevApk/#app"}
+  }
+ ]
+}
+</script>
+
+<script type="application/ld+json" id="faq-ld">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {"@type": "Question", "name": "Is MegaDev really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It's free, with no ads, no subscriptions and no in-app purchases."}},
+  {"@type": "Question", "name": "Do I need Termux?", "acceptedAnswer": {"@type": "Answer", "text": "No. MegaDev runs Python, Node.js, C and C++, Java, PHP, Ruby and Lua with built-in runtimes you download inside the app, and HTML, Markdown and shell scripts need nothing at all. With Termux you also get every language and tool Termux has, plus a Termux shell, pkg and git right inside MegaDev."}},
+  {"@type": "Question", "name": "How do I connect MegaDev to Termux?", "acceptedAnswer": {"@type": "Answer", "text": "Install Termux from F-Droid or GitHub (the Play Store version is outdated). In MegaDev open Settings › Running code › Runtimes, tap “Allow running commands”, then copy the one-line setup and paste it into Termux once. After that, Run, Termux shell tabs, git and Termux home all work from MegaDev."}},
+  {"@type": "Question", "name": "What is a Termux shell tab?", "acceptedAnswer": {"@type": "Answer", "text": "Turn on Settings › Features › Terminal page, tap + and choose “Termux shell”. You get Termux's own bash with pkg, your ~/.bashrc and everything you installed, as a tab inside MegaDev next to your code. Install util-linux in Termux (pkg install util-linux) for a full terminal that resizes with the screen."}},
+  {"@type": "Question", "name": "Which languages can it run?", "acceptedAnswer": {"@type": "Answer", "text": "Built in: Python, Node.js, C and C++ (Clang), Java, PHP, Ruby and Lua, plus make, CMake and LaTeX. Through Termux also Go, Rust, Kotlin, TypeScript, Perl, Dart, R, Zig, Nim, Haskell, C# and anything else Termux packages. Syntax colours cover about 50 languages."}},
+  {"@type": "Question", "name": "Do the built-in runtimes work on every phone?", "acceptedAnswer": {"@type": "Answer", "text": "They are built for 64-bit ARM (arm64-v8a), which almost every Android phone of the last years uses. Python also works on x86_64. On other devices MegaDev runs your code through Termux instead."}},
+  {"@type": "Question", "name": "Can I run a web server and see the page?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. When your program prints a local address like http://127.0.0.1:8000, MegaDev opens the page next to your code and reloads it when you save; Node and Python servers restart by themselves. The Browser tab has DevTools with Network, Console and Elements for the same page."}},
+  {"@type": "Question", "name": "Can it show windows from tkinter, pygame or Swing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in the Display tab, through Termux's VNC server or MegaDev's own display packs. Those windows have no OpenGL and no sound."}},
+  {"@type": "Question", "name": "Does it work with a keyboard and on tablets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ctrl+S, Ctrl+P, Ctrl+Shift+P, Ctrl+F, F5 and many more shortcuts work with a hardware keyboard, and tablets get a side rail with the file tree beside the editor and the preview next to your code. On a phone, an extra keys row adds Tab, arrows and symbols."}},
+  {"@type": "Question", "name": "Where are my projects saved?", "acceptedAnswer": {"@type": "Answer", "text": "Wherever you like. New projects go to Internal storage/DCIM/MegaDev by default, and you can open any folder, including Termux's home folder. Keep projects in shared storage if you run them with Termux, because Termux can't see MegaDev's private folders."}},
+  {"@type": "Question", "name": "How do I install it, and how do updates work?", "acceptedAnswer": {"@type": "Answer", "text": "Download MegaDev.apk on your Android phone and open it. If Android asks, allow installing apps from your browser or file manager. MegaDev checks for new versions once a day and can install them by itself (silently on Android 12+), and never while your code is running."}},
+  {"@type": "Question", "name": "I used MegaPad. What changed?", "acceptedAnswer": {"@type": "Answer", "text": "MegaPad is now called MegaDev. It is a new app, so install MegaDev, open your project folders in it again, then uninstall MegaPad."}},
+  {"@type": "Question", "name": "Why isn't it on Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "MegaDev is published directly as an APK on this site and its GitHub releases page."}}
+ ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="stars" aria-hidden="true"></div>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="i-down" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></g>
+    <g id="i-code" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></g>
+    <g id="i-term" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="M6 9l3 3-3 3M12 15h6"/></g>
+    <g id="i-play" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M10 8.5v7l5.5-3.5z"/></g>
+    <g id="i-box" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8v13H3V8M1 3h22v5H1zM10 12h4"/></g>
+    <g id="i-folder" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></g>
+    <g id="i-search" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></g>
+    <g id="i-spark" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></g>
+    <g id="i-key" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></g>
+    <g id="i-split" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M12 3v18"/></g>
+    <g id="i-eye" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></g>
+    <g id="i-globe" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></g>
+    <g id="i-bug" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="14" rx="5"/><path d="M9 7V5a3 3 0 0 1 6 0v2M3 13h4M17 13h4M4 7l3 2M20 7l-3 2M4 20l3-2M20 20l-3-2M12 11v10"/></g>
+    <g id="i-book" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></g>
+    <g id="i-db" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></g>
+    <g id="i-git" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5c0 4-6 3-11 5.5"/></g>
+    <g id="i-send" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></g>
+    <g id="i-tool" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></g>
+    <g id="i-history" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v5h5"/><path d="M3.05 13A9 9 0 1 0 6 5.3L3 8"/><path d="M12 7v5l4 2"/></g>
+    <g id="i-auto" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></g>
+    <g id="i-window" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="2.5"/><path d="M2 8h20M6 5.5h.01M9 5.5h.01"/></g>
+    <g id="i-tablet" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="M7 4v16"/></g>
+    <g id="i-palette" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A5.7 5.7 0 0 0 22 9.7C22 5.4 17.5 2 12 2z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/></g>
+    <g id="i-layers" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></g>
+    <g id="i-refresh" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36L21 8"/><path d="M21 3v5h-5"/></g>
+    <g id="i-shield" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></g>
+    <g id="i-file" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></g>
+  </defs>
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="34" height="34">MegaDev</a>
+    <nav class="links"><a href="#screenshots">Screenshots</a><a href="#termux">Termux</a><a href="#runtimes">Runtimes</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
+    <a class="btn" href="https://github.com/MegaMind2999/MegaDevApk/releases/latest/download/MegaDev.apk"><svg viewBox="0 0 24 24"><use href="#i-down"/></svg>Download</a>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <section class="hero" aria-labelledby="title">
+    <div>
+      <span class="eyebrow">Free for Android</span>
+      <h1 id="title">Code on your phone. <span class="grad-text">Termux built in.</span></h1>
+      <p class="lead">MegaDev is a real code editor for Android phones and tablets. Open a folder, edit with syntax colours, and press Run: your code runs with Termux, or with Python, Node.js, C/C++, Java and more downloaded right inside the app. Termux shell tabs, git, a live web preview, DevTools, a debugger and notebooks are all one tap away.</p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/MegaMind2999/MegaDevApk/releases/latest/download/MegaDev.apk"><svg viewBox="0 0 24 24"><use href="#i-down"/></svg>Download MegaDev APK</a>
+        <a class="btn ghost" href="https://github.com/MegaMind2999/MegaDevApk/releases/latest">Release notes</a>
+      </div>
+      <div class="pills">
+        <span class="pill"><b>Free</b> forever</span>
+        <span class="pill"><b>No</b> ads or tracking</span>
+        <span class="pill">Phones &amp; <b>tablets</b></span>
+        <span class="pill">Android <b>7.0+</b></span>
+      </div>
+    </div>
+
+    <div class="stage" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="phone">
+        <div class="screen">
+          <div class="notch"></div>
+          <div class="ed-bar"><img src="icon.png" alt=""><b class="grad-text">MegaDev</b><span class="run"></span></div>
+          <div class="ed-tabs"><span class="on">python-expenses</span><span>node-chat</span></div>
+          <div class="code"><i>1</i><span class="k">from</span> http.server <span class="k">import</span> serve
+<i>2</i><span class="k">import</span> sqlite3, json
+<i>3</i>
+<i>4</i>PORT = <span class="n">8000</span>
+<i>5</i>db = sqlite3.connect(<span class="s">"expenses.db"</span>)
+<i>6</i>
+<i>7</i><span class="k">def</span> <span class="f">summary</span>():
+<i>8</i>    rows = db.execute(<span class="s">"SELECT …"</span>)
+<i>9</i>    <span class="k">return</span> json.dumps(rows)
+<i>10</i>
+<i>11</i><span class="c"># Run it: Termux or built-in</span>
+<i>12</i>serve(PORT, summary)</div>
+          <div class="console"><span class="p">▶ python server.py</span> (Termux)
+Running at http://127.0.0.1:8000
+GET /api/summary <span class="ok">→ 200</span>
+GET /app.js <span class="ok">→ 200</span>
+<span class="cursor"></span></div>
+          <div class="srv">🌐 127.0.0.1:8000<em>Preview</em></div>
+        </div>
+      </div>
+      <div class="float-card fc-1"><div class="ico i-green"><svg viewBox="0 0 24 24"><use href="#i-term"/></svg></div><div><b>Running in Termux</b><span>Output streams into MegaDev</span></div></div>
+      <div class="float-card fc-2"><div class="ico i-violet"><svg viewBox="0 0 24 24"><use href="#i-box"/></svg></div><div><b>Python 3.14 installed</b><span>Built-in runtime · 11 MB</span></div></div>
+      <div class="float-card fc-3"><div class="ico i-cyan"><svg viewBox="0 0 24 24"><use href="#i-eye"/></svg></div><div><b>Preview reloaded</b><span>Saved server.py · restarted</span></div></div>
+    </div>
+  </section>
+
+  <div class="counts reveal">
+    <div><b class="grad-text">~50</b><span>languages coloured</span></div>
+    <div><b class="grad-text">20+</b><span>languages to run</span></div>
+    <div><b class="grad-text">12</b><span>built-in runtimes</span></div>
+    <div><b class="grad-text">34</b><span>examples</span></div>
+    <div><b class="grad-text">163</b><span>snippets</span></div>
+    <div><b class="grad-text">26</b><span>dev tools</span></div>
+  </div>
+
+  <section id="how" class="center reveal">
+    <span class="eyebrow">How it works</span>
+    <h2>Open, edit, <span class="grad-text">run</span></h2>
+    <p class="lead">Everything happens on your phone. No laptop, no cloud workspace, no account.</p>
+  </section>
+  <div class="steps">
+    <div class="step reveal"><h3>Open a folder or an example</h3><p>Any folder on your phone becomes a workspace tab, with its files as tabs inside. New here? Start from one of 34 ready-made programs and projects.</p></div>
+    <div class="step reveal"><h3>Write your code</h3><p>Syntax colours, suggestions, snippets, Emmet, find and replace, search in files and an extra keys row for Tab, arrows and symbols.</p></div>
+    <div class="step reveal"><h3>Press Run</h3><p>MegaDev picks Termux when it has the language, or a built-in runtime. Output, input and errors show in the console, and web pages open beside your code.</p></div>
+  </div>
+
+  <section id="screenshots" class="center reveal">
+    <span class="eyebrow">Take a look</span>
+    <h2>See it <span class="grad-text">in action</span></h2>
+    <div class="shots">
+      <figure><img src="screenshots/home.jpg" alt="Projects screen: open folder, new project, examples, Termux home, clone repository and the open workspaces" loading="lazy"><figcaption>Your projects</figcaption></figure>
+      <figure><img src="screenshots/examples.jpg" alt="Examples list: full web apps in PHP, Node.js and Python with SQLite, and a portfolio website" loading="lazy"><figcaption>34 examples</figcaption></figure>
+      <figure><img src="screenshots/editor.jpg" alt="The editor showing a Python web server with syntax colours, workspace and file tabs" loading="lazy"><figcaption>The editor</figcaption></figure>
+      <figure><img src="screenshots/files.jpg" alt="File tree drawer with folders expanded: Python, JavaScript, HTML and CSS files" loading="lazy"><figcaption>File tree</figcaption></figure>
+      <figure><img src="screenshots/run.jpg" alt="A Python server running with Termux: the console shows requests and the live preview shows the web page" loading="lazy"><figcaption>Run with live preview</figcaption></figure>
+      <figure><img src="screenshots/termux.jpg" alt="A Termux shell tab inside MegaDev running git, python and unit tests" loading="lazy"><figcaption>Termux inside MegaDev</figcaption></figure>
+      <figure><img src="screenshots/runtimes.jpg" alt="Runtimes page: Termux installed and allowed, the one-line setup, and the built-in Python and Node.js runtimes" loading="lazy"><figcaption>Termux or built-in</figcaption></figure>
+      <figure><img src="screenshots/notebook.jpg" alt="A Jupyter notebook with markdown and Python cells and their output" loading="lazy"><figcaption>Jupyter notebooks</figcaption></figure>
+      <figure><img src="screenshots/debugger.jpg" alt="Python debugger paused on a breakpoint with local variables shown" loading="lazy"><figcaption>Debugger</figcaption></figure>
+      <figure><img src="screenshots/devtools.jpg" alt="Browser tab showing a local web app with the DevTools Network list underneath" loading="lazy"><figcaption>Browser with DevTools</figcaption></figure>
+      <figure><img src="screenshots/sqlite.jpg" alt="SQLite viewer showing the rows of an expenses table" loading="lazy"><figcaption>SQLite viewer</figcaption></figure>
+      <figure><img src="screenshots/sqlite-sql.jpg" alt="SQL tab with a GROUP BY query and a bar chart of the result" loading="lazy"><figcaption>SQL with charts</figcaption></figure>
+      <figure><img src="screenshots/git.jpg" alt="Source control screen: branch, pull and push, commit box, changed files and recent commits" loading="lazy"><figcaption>Git</figcaption></figure>
+      <figure><img src="screenshots/toolbox.jpg" alt="Toolbox with 26 developer tools such as Base64, URL encode, JWT, hashes and HMAC" loading="lazy"><figcaption>Developer toolbox</figcaption></figure>
+      <figure><img src="screenshots/automations.jpg" alt="New automation: choose when a script runs, on a schedule, when Wi-Fi connects, when charging and more" loading="lazy"><figcaption>Automations</figcaption></figure>
+      <figure><img src="screenshots/features.jpg" alt="Settings, Features: Termux integration, built-in runtimes, automations, git, browser and terminal page switches" loading="lazy"><figcaption>Only what you use</figcaption></figure>
+      <figure><img src="screenshots/themes.jpg" alt="Appearance settings: theme, AMOLED black, app size and 16 accent colors" loading="lazy"><figcaption>Make it yours</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="termux" class="center reveal">
+    <span class="eyebrow">Your Termux portal</span>
+    <h2>Love Termux? <span class="warm-text">MegaDev is the editor it was missing.</span></h2>
+    <p class="lead">Termux gives Android a real Linux toolbox. MegaDev puts a full editor on top of it: write in MegaDev, run with Termux's packages, and open Termux's own bash as a tab right next to your code. You keep Termux exactly as it is, with your packages and settings.</p>
+  </section>
+  <div class="bridge reveal">
+    <div class="side">
+      <h3><span class="tx">&gt;_</span>Termux</h3>
+      <ul>
+        <li>bash, <code>pkg</code> and thousands of packages</li>
+        <li>Python, Node.js, clang, Go, Rust, Java, Ruby, PHP and more</li>
+        <li>git, ssh, make, your dotfiles</li>
+        <li>Its own private home folder</li>
+        <li>A VNC server for GUI programs</li>
+      </ul>
+    </div>
+    <div class="link"><span>⇄</span>connected</div>
+    <div class="side us">
+      <h3><img src="icon.png" alt="">MegaDev</h3>
+      <ul>
+        <li><b>Run</b> sends your file to Termux and streams the output into MegaDev's console, with input and Stop</li>
+        <li><b>Termux shell tabs</b>: Termux's bash, pkg and ~/.bashrc inside MegaDev, next to MegaDev shell tabs</li>
+        <li><b>Termux home</b> opens as a normal project: browse, edit and run files in <code>~</code></li>
+        <li><b>Git</b> screen: commit, push, pull and branches, run by Termux's git</li>
+        <li><b>Missing a language?</b> MegaDev sends the <code>pkg install</code> to Termux for you</li>
+        <li>Format on save with Termux's Black, Prettier or clang-format, and GUI windows in the Display tab</li>
+      </ul>
+    </div>
+  </div>
+  <div class="setup reveal">
+    <ol>
+      <li><b>Install Termux</b> from F-Droid or GitHub (the Play Store version is outdated).</li>
+      <li>In MegaDev open <b>Settings › Running code › Runtimes</b> and tap <b>Allow running commands</b>.</li>
+      <li>Tap <b>Copy</b>, then <b>Open Termux</b>, and paste the one-line setup once. It lets Termux accept commands from MegaDev and see your files:
+        <pre>termux-setup-storage; mkdir -p ~/.termux &amp;&amp; echo 'allow-external-apps=true' &gt;&gt; ~/.termux/termux.properties &amp;&amp; termux-reload-settings</pre></li>
+      <li>Optional: <code>pkg install util-linux git</code> for full Termux shell tabs and the Git screen.</li>
+    </ol>
+  </div>
+  <div class="compare reveal">
+    <table>
+      <thead><tr><th scope="col"></th><th scope="col">Termux on its own</th><th scope="col" class="us">Termux + MegaDev</th></tr></thead>
+      <tbody>
+        <tr><td>Editing code</td><td>nano or vim in the terminal</td><td class="us"><span class="yes">✓</span>Tabs, file tree, syntax colours, suggestions, search and replace</td></tr>
+        <tr><td>Running a file</td><td>Type the command each time</td><td class="us"><span class="yes">✓</span>Press Run or F5; arguments and input remembered per file</td></tr>
+        <tr><td>Web servers</td><td>Switch to a browser and reload by hand</td><td class="us"><span class="yes">✓</span>The page opens beside your code and reloads on save</td></tr>
+        <tr><td>Git</td><td>Commands only</td><td class="us"><span class="yes">✓</span>Changes, diffs, commit, push and branches on one screen</td></tr>
+        <tr><td>Errors</td><td>Read the traceback</td><td class="us"><span class="yes">✓</span>Errors from Python, clang and Rust underlined in your code</td></tr>
+        <tr><td>Terminal</td><td>One app, switch back and forth</td><td class="us"><span class="yes">✓</span>Termux bash tabs inside MegaDev, plus Termux itself when you want it</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note reveal">Termux is an independent open-source project. MegaDev is not affiliated with it and works with the official Termux app from F-Droid or GitHub.</p>
+
+  <section id="runtimes" class="center reveal">
+    <span class="eyebrow">No Termux? No problem</span>
+    <h2>Built-in runtimes, <span class="grad-text">one tap each</span></h2>
+    <p class="lead">Download only the languages you need inside MegaDev, and remove them any time. Each one is checked before it installs. Your code runs in MegaDev's own console and terminal.</p>
+  </section>
+  <div class="packs reveal">
+    <div class="pack"><b>Python</b><span class="v">3.14</span><p>pip, the REPL and a packages screen. Runs notebooks and the debugger.</p><span class="sz">11 MB</span></div>
+    <div class="pack"><b>Node.js</b><span class="v">24 LTS</span><p>npm, npx and corepack. Debugger included.</p><span class="sz">40 MB</span></div>
+    <div class="pack"><b>C / C++ (Clang)</b><span class="v">21</span><p>Up to C++23 with libc++ and the LLVM linker.</p><span class="sz">56 MB</span></div>
+    <div class="pack"><b>Java</b><span class="v">OpenJDK 21</span><p>java, javac, jar and jshell.</p><span class="sz">71 MB</span></div>
+    <div class="pack"><b>PHP</b><span class="v">8.5</span><p>CLI, the built-in web server (<code>php -S</code>) and SQLite.</p><span class="sz">32 MB</span></div>
+    <div class="pack"><b>Ruby</b><span class="v">4.0</span><p>irb, gem and bundler.</p><span class="sz">18 MB</span></div>
+    <div class="pack"><b>Lua</b><span class="v">5.4</span><p>lua and luac.</p><span class="sz">1.5 MB</span></div>
+    <div class="pack"><b>Build tools</b><span class="v">CMake 4.5</span><p>make, cmake, ninja and pkg-config for C and C++ projects.</p><span class="sz">38 MB</span></div>
+    <div class="pack"><b>LaTeX (Tectonic)</b><span class="v">0.17</span><p>Compile .tex to PDF and read it in MegaDev's PDF viewer.</p><span class="sz">24 MB</span></div>
+    <div class="pack"><b>X11 display</b><span class="v">1.16</span><p>A window for GUI programs in the Display tab.</p><span class="sz">18 MB</span></div>
+    <div class="pack"><b>Tk (tkinter)</b><span class="v">8.6</span><p>Python desktop windows, with the X11 display.</p><span class="sz">11 MB</span></div>
+    <div class="pack"><b>SDL2 + pygame-ce</b><span class="v">2.32</span><p>Make little games in Python.</p><span class="sz">15 MB</span></div>
+  </div>
+  <p class="note reveal">Built-in runtimes are for 64-bit ARM phones (almost every phone of the last years); Python also runs on x86_64. Other devices run code through Termux.</p>
+  <div class="langs reveal" aria-label="Languages MegaDev can run">
+    <span class="b">Python</span><span class="b">JavaScript</span><span class="b">C</span><span class="b">C++</span><span class="b">Java</span><span class="b">PHP</span><span class="b">Ruby</span><span class="b">Lua</span><span class="b">Shell</span><span class="b">HTML</span><span class="b">Markdown</span><span class="b">LaTeX</span>
+    <span>TypeScript</span><span>Go</span><span>Rust</span><span>Kotlin</span><span>Perl</span><span>Dart</span><span>R</span><span>Zig</span><span>Nim</span><span>Haskell</span><span>C#</span>
+  </div>
+  <p class="legend reveal"><i></i>built in or no setup <i class="t"></i>with Termux</p>
+
+  <section id="features" class="center reveal">
+    <span class="eyebrow">Everything you need</span>
+    <h2>A desktop-class IDE, <span class="grad-text">made for touch</span></h2>
+    <p class="lead">Learning to code, fixing a script on the bus or building a full web app: MegaDev has the tools, and you switch off what you don't use.</p>
+  </section>
+  <div class="features">
+    <div class="feature reveal"><div class="ico i-violet"><svg viewBox="0 0 24 24"><use href="#i-code"/></svg></div><h3>A real editor</h3><p>Syntax colours for about 50 languages, line numbers, bracket closing, word wrap, ligatures, minimap, zoom and autosave. Encodings and line endings are kept as they were.</p></div>
+    <div class="feature reveal"><div class="ico i-blue"><svg viewBox="0 0 24 24"><use href="#i-folder"/></svg></div><h3>Projects as tabs</h3><p>Each folder is a workspace tab, each file a tab inside it, all restored when you come back. Pin folders to the app icon's menu, star files, and open files from any app.</p></div>
+    <div class="feature reveal"><div class="ico i-cyan"><svg viewBox="0 0 24 24"><use href="#i-search"/></svg></div><h3>Find anything</h3><p>Quick Open (Ctrl+P), a command palette (Ctrl+Shift+P), Go to symbol, Go to line, and search and replace across the project with regex and file filters.</p></div>
+    <div class="feature reveal"><div class="ico i-pink"><svg viewBox="0 0 24 24"><use href="#i-spark"/></svg></div><h3>Write less, type less</h3><p>Suggestions from your project and the language, 163 snippets, 13 file templates and Emmet: type <code>ul&gt;li*3</code>, press Tab, get the HTML.</p></div>
+    <div class="feature reveal"><div class="ico i-amber"><svg viewBox="0 0 24 24"><use href="#i-key"/></svg></div><h3>Keyboard friendly</h3><p>An extra keys row on the phone keyboard (Tab, Esc, arrows, symbols), and Ctrl, Shift and F-key shortcuts with a hardware keyboard.</p></div>
+    <div class="feature reveal"><div class="ico i-green"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></div><h3>Run anything</h3><p>Run a file or a project (npm scripts, Makefile, CMake, Cargo, Go). Pass arguments, type input, stop it, and jump to errors underlined in your code.</p></div>
+    <div class="feature reveal"><div class="ico i-violet"><svg viewBox="0 0 24 24"><use href="#i-eye"/></svg></div><h3>Live preview</h3><p>Web servers open beside your code and reload on save. HTML and Markdown preview live, with math, and save as PDF. LaTeX compiles to a PDF you can read in the app.</p></div>
+    <div class="feature reveal"><div class="ico i-cyan"><svg viewBox="0 0 24 24"><use href="#i-globe"/></svg></div><h3>Browser with DevTools</h3><p>A browser tab for your local servers and any site, with a Network list (copy as cURL), a JavaScript console, and Elements, Resources and Sources.</p></div>
+    <div class="feature reveal"><div class="ico i-pink"><svg viewBox="0 0 24 24"><use href="#i-bug"/></svg></div><h3>Debugger</h3><p>Tap a line number for a breakpoint, then step through Python or Node.js. Variables you can change, watches, call stack, and conditional or logging breakpoints.</p></div>
+    <div class="feature reveal"><div class="ico i-amber"><svg viewBox="0 0 24 24"><use href="#i-book"/></svg></div><h3>Jupyter notebooks</h3><p>Open .ipynb files and run cells with the built-in Python: rich output, matplotlib charts, <code>input()</code>, <code>%pip</code> and shell commands.</p></div>
+    <div class="feature reveal"><div class="ico i-blue"><svg viewBox="0 0 24 24"><use href="#i-db"/></svg></div><h3>SQLite viewer</h3><p>Open any database: browse rows, see tables and relationships, run SQL and turn results into a chart. Read-only until you allow changes.</p></div>
+    <div class="feature reveal"><div class="ico i-green"><svg viewBox="0 0 24 24"><use href="#i-git"/></svg></div><h3>Git</h3><p>Clone, commit, amend, push, pull and switch branches with Termux's git, see diffs of every change, and change marks next to the lines you edited.</p></div>
+    <div class="feature reveal"><div class="ico i-violet"><svg viewBox="0 0 24 24"><use href="#i-term"/></svg></div><h3>Terminal</h3><p>Terminal tabs in the editor and a full-screen terminal page with Termux or MegaDev shells, 15 colour themes, your own font, pinch zoom and a picture background.</p></div>
+    <div class="feature reveal"><div class="ico i-cyan"><svg viewBox="0 0 24 24"><use href="#i-send"/></svg></div><h3>HTTP client</h3><p>Write requests in .http files and send them with Run: environments, variables, chained responses, cURL import and export, and a pretty response view.</p></div>
+    <div class="feature reveal"><div class="ico i-amber"><svg viewBox="0 0 24 24"><use href="#i-tool"/></svg></div><h3>Developer toolbox</h3><p>26 tools: Base64, URL, JWT, hashes and HMAC, UUIDs, timestamps, colours, JSON ↔ YAML, JSON to types, cron, passwords, plus a regex tester and a hex editor.</p></div>
+    <div class="feature reveal"><div class="ico i-pink"><svg viewBox="0 0 24 24"><use href="#i-history"/></svg></div><h3>Split, diff and history</h3><p>Two files side by side, compare with the saved file or another file, and a local history of every save that you can restore.</p></div>
+    <div class="feature reveal"><div class="ico i-blue"><svg viewBox="0 0 24 24"><use href="#i-file"/></svg></div><h3>Smart file views</h3><p>JSON checked as you type with a tree view, CSV and TSV as an editable table, format document, and a code screenshot to share your snippet as an image.</p></div>
+    <div class="feature reveal"><div class="ico i-green"><svg viewBox="0 0 24 24"><use href="#i-window"/></svg></div><h3>GUI programs</h3><p>tkinter, pygame and Swing windows open in the Display tab: tap to click, long-press to right-click, two fingers to scroll.</p></div>
+    <div class="feature reveal"><div class="ico i-violet"><svg viewBox="0 0 24 24"><use href="#i-auto"/></svg></div><h3>Automations <span class="beta">beta</span></h3><p>Run a script every hour, at 8:00, when Wi-Fi connects, when you plug in the charger or share a text to it. Scripts can notify, vibrate and copy with one line.</p></div>
+    <div class="feature reveal"><div class="ico i-cyan"><svg viewBox="0 0 24 24"><use href="#i-layers"/></svg></div><h3>Processes and ports</h3><p>See what your code started, with CPU and memory, the ports it listens on, and stop a process or open a port in the browser.</p></div>
+    <div class="feature reveal"><div class="ico i-amber"><svg viewBox="0 0 24 24"><use href="#i-palette"/></svg></div><h3>Stunning themes</h3><p>Light, dark and AMOLED, 16 accent colors with a matching app icon, 10 animated backgrounds, and App size to fit your eyes.</p></div>
+  </div>
+
+  <section id="tablet" class="center reveal">
+    <span class="eyebrow">Phones and tablets</span>
+    <h2>Big screen? <span class="grad-text">Everything side by side.</span></h2>
+    <p class="lead">On a tablet or foldable, the file tree, your code and the live preview sit next to each other. Add a keyboard and it feels like a laptop.</p>
+  </section>
+  <a class="wide-shot reveal" href="screenshots/tablet.jpg"><img src="screenshots/tablet.jpg" alt="MegaDev on a tablet: file tree, HTML code and the live preview of the page side by side" loading="lazy" width="1280" height="800"></a>
+
+  <div class="band reveal">
+    <div class="shield"><svg viewBox="0 0 24 24"><use href="#i-shield"/></svg></div>
+    <div>
+      <h2>Your code stays on your phone</h2>
+      <p>There is no MegaDev account, server or cloud. Your files are edited and run on your device. MegaDev only goes online to check for updates and to download the runtimes you ask for, and has no ads and no analytics.</p>
+      <ul><li>📁 Your folders, your files</li><li>🔒 Local servers on 127.0.0.1</li><li>🚫 No tracking</li><li>🔋 Off features stay idle</li></ul>
+    </div>
+  </div>
+
+  <section id="faq" class="center reveal">
+    <span class="eyebrow">Questions</span>
+    <h2>Good to know</h2>
+  </section>
+  <div class="faq">
+    <details><summary>Is MegaDev really free?</summary><p>Yes. It's free, with no ads, no subscriptions and no in-app purchases.</p></details>
+    <details><summary>Do I need Termux?</summary><p>No. MegaDev runs Python, Node.js, C and C++, Java, PHP, Ruby and Lua with built-in runtimes you download inside the app, and HTML, Markdown and shell scripts need nothing at all. With Termux you also get every language and tool Termux has, plus a Termux shell, pkg and git right inside MegaDev.</p></details>
+    <details><summary>How do I connect MegaDev to Termux?</summary><p>Install Termux from F-Droid or GitHub (the Play Store version is outdated). In MegaDev open Settings › Running code › Runtimes, tap “Allow running commands”, then copy the one-line setup and paste it into Termux once. After that, Run, Termux shell tabs, git and Termux home all work from MegaDev.</p></details>
+    <details><summary>What is a Termux shell tab?</summary><p>Turn on Settings › Features › Terminal page, tap + and choose “Termux shell”. You get Termux's own bash with pkg, your ~/.bashrc and everything you installed, as a tab inside MegaDev next to your code. Install util-linux in Termux (pkg install util-linux) for a full terminal that resizes with the screen.</p></details>
+    <details><summary>Which languages can it run?</summary><p>Built in: Python, Node.js, C and C++ (Clang), Java, PHP, Ruby and Lua, plus make, CMake and LaTeX. Through Termux also Go, Rust, Kotlin, TypeScript, Perl, Dart, R, Zig, Nim, Haskell, C# and anything else Termux packages. Syntax colours cover about 50 languages.</p></details>
+    <details><summary>Do the built-in runtimes work on every phone?</summary><p>They are built for 64-bit ARM (arm64-v8a), which almost every Android phone of the last years uses. Python also works on x86_64. On other devices MegaDev runs your code through Termux instead.</p></details>
+    <details><summary>Can I run a web server and see the page?</summary><p>Yes. When your program prints a local address like http://127.0.0.1:8000, MegaDev opens the page next to your code and reloads it when you save; Node and Python servers restart by themselves. The Browser tab has DevTools with Network, Console and Elements for the same page.</p></details>
+    <details><summary>Can it show windows from tkinter, pygame or Swing?</summary><p>Yes, in the Display tab, through Termux's VNC server or MegaDev's own display packs. Those windows have no OpenGL and no sound.</p></details>
+    <details><summary>Does it work with a keyboard and on tablets?</summary><p>Yes. Ctrl+S, Ctrl+P, Ctrl+Shift+P, Ctrl+F, F5 and many more shortcuts work with a hardware keyboard, and tablets get a side rail with the file tree beside the editor and the preview next to your code. On a phone, an extra keys row adds Tab, arrows and symbols.</p></details>
+    <details><summary>Where are my projects saved?</summary><p>Wherever you like. New projects go to Internal storage/DCIM/MegaDev by default, and you can open any folder, including Termux's home folder. Keep projects in shared storage if you run them with Termux, because Termux can't see MegaDev's private folders.</p></details>
+    <details><summary>How do I install it, and how do updates work?</summary><p>Download <a href="https://github.com/MegaMind2999/MegaDevApk/releases/latest/download/MegaDev.apk">MegaDev.apk</a> on your Android phone and open it. If Android asks, allow installing apps from your browser or file manager. MegaDev checks for new versions once a day and can install them by itself (silently on Android 12+), and never while your code is running.</p></details>
+    <details><summary>I used MegaPad. What changed?</summary><p>MegaPad is now called MegaDev. It is a new app, so install MegaDev, open your project folders in it again, then uninstall MegaPad.</p></details>
+    <details><summary>Why isn't it on Google Play?</summary><p>MegaDev is published directly as an APK on this site and its GitHub releases page.</p></details>
+  </div>
+
+  <section id="more" class="center reveal">
+    <span class="eyebrow">More from MegaMind</span>
+    <h2>Also try <span class="grad-text">MegaShare, MegaDo and MegaDL</span></h2>
+  </section>
+  <div class="promo reveal">
+    <img src="megashare.png" alt="MegaShare app icon" width="96" height="96">
+    <div>
+      <h3>MegaShare: share files with anyone</h3>
+      <p>Turn your phone into a file page on your Wi-Fi or hotspot. Anyone scans the QR code and downloads or uploads in their browser, no app needed. Watch party, app sharing and a split APK installer included.</p>
+      <div class="tags"><span>Any browser</span><span>No internet</span><span>Watch party</span><span>Share apps</span><span>Free</span></div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://megamind2999.github.io/MegaShareApk/">See MegaShare</a>
+      <a class="btn ghost" href="https://github.com/MegaMind2999/MegaShareApk/releases/latest/download/MegaShare.apk">Download APK</a>
+    </div>
+  </div>
+  <div class="promo reveal">
+    <img src="megado.png" alt="MegaDo app icon" width="96" height="96">
+    <div>
+      <h3>MegaDo: tasks, notes and reminders</h3>
+      <p>Your to-dos, notes, alarms and timers in one beautiful app, with the same themes as MegaDev. Reminders that ring like an alarm or when you arrive somewhere, notes with photos, drawings and voice, and sync through your own Google Drive.</p>
+      <div class="tags"><span>Alarms &amp; timers</span><span>Location reminders</span><span>Rich notes</span><span>Drive sync</span><span>Free</span></div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://megamind2999.github.io/MegaDoApk/">See MegaDo</a>
+      <a class="btn ghost" href="https://github.com/MegaMind2999/MegaDoApk/releases/latest/download/MegaDo.apk">Download APK</a>
+    </div>
+  </div>
+  <div class="promo reveal">
+    <img src="megadl.png" alt="MegaDL app icon" width="96" height="96">
+    <div>
+      <h3>MegaDL: download manager for Android and Windows</h3>
+      <p>Share or paste a link and get music as Opus or MP3 with cover art and synced lyrics, video at the quality you pick, or any file over many connections with pause and resume. Your phone and PC send downloads to each other, and a browser extension catches downloads for you.</p>
+      <div class="tags"><span>Music &amp; video</span><span>Fast direct files</span><span>Phone &amp; PC</span><span>Browser extension</span><span>Free</span></div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://megamind2999.github.io/MegaDLAPK/">See MegaDL</a>
+      <a class="btn ghost" href="https://github.com/MegaMind2999/MegaDLAPK/releases/latest/download/MegaDL.apk">Download APK</a>
+    </div>
+  </div>
+
+  <section id="download" class="cta reveal">
+    <img src="icon.png" alt="MegaDev app icon" width="88" height="88">
+    <h2>Get MegaDev <span class="grad-text">today</span></h2>
+    <p class="lead" style="margin-inline:auto">Free for Android 7.0 and newer, on phones and tablets. Add Termux for every Linux tool, or just use the built-in runtimes.</p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/MegaMind2999/MegaDevApk/releases/latest/download/MegaDev.apk"><svg viewBox="0 0 24 24"><use href="#i-down"/></svg>Download the latest APK</a>
+      <a class="btn ghost" href="https://github.com/MegaMind2999/MegaDevApk/releases">All versions</a>
+    </div>
+    <div class="install">
+      <div><b>1. Download</b>Get MegaDev.apk on your Android phone or tablet.</div>
+      <div><b>2. Install</b>Open it and allow installs from your browser if asked.</div>
+      <div><b>3. Code</b>Open a folder or an example and press Run.</div>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="28" height="28">MegaDev</a>
+    <span>© <span class="year">2026</span> MegaMind</span><script>document.querySelectorAll('.year').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="https://megamind2999.github.io/MegaShareApk/">MegaShare</a>
+      <a href="https://megamind2999.github.io/MegaDoApk/">MegaDo</a>
+      <a href="https://megamind2999.github.io/MegaDLAPK/">MegaDL</a>
+      <a href="https://github.com/MegaMind2999/MegaDevApk/releases">Releases</a>
+      <a href="https://github.com/MegaMind2999/MegaDevApk/issues">Report a problem</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Fade sections in as they scroll into view.
+  (function () {
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(function (e) { io.observe(e); });
+  })();
+</script>
+<script>
+  // Screenshot viewer: click a screenshot to see it big. Arrows/swipe for next, Esc or tap outside to close.
+  (function () {
+    var imgs = Array.prototype.slice.call(document.querySelectorAll('.shots img'));
+    if (!imgs.length) return;
+    var svg = function (d) { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + d + '"/></svg>'; };
+    var lb = document.createElement('div');
+    lb.className = 'lb'; lb.hidden = true;
+    lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Screenshot');
+    lb.innerHTML = '<button class="lb-x" aria-label="Close">' + svg('M18 6 6 18M6 6l12 12') + '</button>' +
+      '<button class="lb-prev" aria-label="Previous screenshot">' + svg('M15 18l-6-6 6-6') + '</button>' +
+      '<figure><img alt=""><figcaption></figcaption></figure>' +
+      '<button class="lb-next" aria-label="Next screenshot">' + svg('M9 18l6-6-6-6') + '</button>';
+    document.body.appendChild(lb);
+    var big = lb.querySelector('img'), cap = lb.querySelector('figcaption'), cur = 0, opener = null;
+
+    function show(i) {
+      cur = (i + imgs.length) % imgs.length;
+      var src = imgs[cur];
+      big.src = src.currentSrc || src.src; big.alt = src.alt;
+      var fc = src.closest('figure') && src.closest('figure').querySelector('figcaption');
+      cap.innerHTML = '';
+      cap.appendChild(document.createTextNode(fc ? fc.textContent : ''));
+      var n = document.createElement('span'); n.textContent = (cur + 1) + ' / ' + imgs.length; cap.appendChild(n);
+      new Image().src = imgs[(cur + 1) % imgs.length].src; // preload the next one
+    }
+    function open(i) {
+      opener = document.activeElement; show(i);
+      lb.hidden = false; document.body.classList.add('lb-lock');
+      requestAnimationFrame(function () { lb.classList.add('open'); });
+      lb.querySelector('.lb-x').focus();
+    }
+    function close() {
+      lb.classList.remove('open'); document.body.classList.remove('lb-lock');
+      setTimeout(function () { lb.hidden = true; }, 200);
+      if (opener && opener.focus) opener.focus();
+    }
+    imgs.forEach(function (img, i) {
+      img.tabIndex = 0; img.setAttribute('role', 'button');
+      img.addEventListener('click', function () { open(i); });
+      img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
+    });
+    lb.querySelector('.lb-x').onclick = close;
+    lb.querySelector('.lb-prev').onclick = function () { show(cur - 1); };
+    lb.querySelector('.lb-next').onclick = function () { show(cur + 1); };
+    lb.addEventListener('click', function (e) { if (e.target === lb || e.target.tagName === 'FIGURE') close(); });
+    document.addEventListener('keydown', function (e) {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') show(cur - 1);
+      else if (e.key === 'ArrowRight') show(cur + 1);
+    });
+    var x0 = null;
+    lb.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', function (e) {
+      if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1));
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://megamind2999.github.io/MegaDevApk/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/icon.png</image:loc><image:title>MegaDev app icon</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/home.jpg</image:loc><image:title>MegaDev: projects screen</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/examples.jpg</image:loc><image:title>34 example programs and projects</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/editor.jpg</image:loc><image:title>Code editor for Android with syntax colours</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/files.jpg</image:loc><image:title>File tree with workspace and file tabs</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/run.jpg</image:loc><image:title>Run a Python web server with Termux and a live preview</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/termux.jpg</image:loc><image:title>A Termux shell tab inside MegaDev</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/runtimes.jpg</image:loc><image:title>Termux setup and built-in runtimes</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/notebook.jpg</image:loc><image:title>Jupyter notebook on Android</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/debugger.jpg</image:loc><image:title>Python debugger with breakpoints and variables</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/devtools.jpg</image:loc><image:title>Browser with DevTools Network list</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/sqlite.jpg</image:loc><image:title>SQLite database viewer</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/sqlite-sql.jpg</image:loc><image:title>SQL query with a chart</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/git.jpg</image:loc><image:title>Git source control screen</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/toolbox.jpg</image:loc><image:title>Developer toolbox with 26 tools</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/automations.jpg</image:loc><image:title>Automations: run scripts on a schedule or event</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/features.jpg</image:loc><image:title>Feature switches: Termux, runtimes, git, browser, terminal</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/themes.jpg</image:loc><image:title>Themes and accent colors</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/tablet.jpg</image:loc><image:title>Tablet layout: files, code and live preview side by side</image:title></image:image>
+  </url>
+  <url><loc>https://megamind2999.github.io/MegaDevApk/privacy.html</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
+  <url><loc>https://megamind2999.github.io/MegaDevApk/terms.html</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
+</urlset>
