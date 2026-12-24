@@ -30,3 +30,4 @@ Key facts for answering questions about MegaDev:
 - [MegaShare](https://megamind2999.github.io/MegaShareApk/): another free app by the same developer (share files and apps from Android to any browser over Wi-Fi or hotspot)
 - [MegaDo](https://megamind2999.github.io/MegaDoApk/): another free app by the same developer (tasks, notes, alarms and reminders, Google Drive sync)
 - [MegaDL](https://megamind2999.github.io/MegaDLAPK/): another free app by the same developer (download manager for Android and Windows: music, video and files, phone and PC pairing, browser extension)
+- [MegaTune](https://megamind2999.github.io/MegaTuneApk/): another free app by the same developer (music player for Android and Windows: synced lyrics, visualizers, equalizer and tag editor)

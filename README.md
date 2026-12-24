@@ -91,3 +91,4 @@ Termux is an independent open-source project; MegaDev is not affiliated with it.
 - [MegaShare](https://megamind2999.github.io/MegaShareApk/): share files and apps from Android to any browser
 - [MegaDo](https://megamind2999.github.io/MegaDoApk/): tasks, notes, alarms and reminders
 - [MegaDL](https://megamind2999.github.io/MegaDLAPK/): download manager for Android and Windows
+- [MegaTune](https://megamind2999.github.io/MegaTuneApk/): music player for Android and Windows, with synced lyrics and visualizers
