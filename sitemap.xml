@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://megamind2999.github.io/MegaDevApk/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <loc>https://megamind2999.github.io/MegaDevApk/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/icon.png</image:loc><image:title>MegaDev app icon</image:title></image:image>
     <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/home.jpg</image:loc><image:title>MegaDev: projects screen</image:title></image:image>
     <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/examples.jpg</image:loc><image:title>34 example programs and projects</image:title></image:image>
@@ -22,6 +22,6 @@
     <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/themes.jpg</image:loc><image:title>Themes and accent colors</image:title></image:image>
     <image:image><image:loc>https://megamind2999.github.io/MegaDevApk/screenshots/tablet.jpg</image:loc><image:title>Tablet layout: files, code and live preview side by side</image:title></image:image>
   </url>
-  <url><loc>https://megamind2999.github.io/MegaDevApk/privacy.html</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
+  <url><loc>https://megamind2999.github.io/MegaDevApk/privacy.html</loc><lastmod>2026-12-25</lastmod><priority>0.3</priority></url>
   <url><loc>https://megamind2999.github.io/MegaDevApk/terms.html</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
 </urlset>

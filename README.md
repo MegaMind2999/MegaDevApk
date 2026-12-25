@@ -66,7 +66,7 @@ MegaDev turns your Android phone or tablet into a place to write and run real co
 
 **More tools**
 - Debugger for Python and Node.js; Jupyter notebooks; SQLite viewer with SQL and charts; HTTP client for .http files
-- Browser tab with DevTools (Network, Console, Elements); 26-tool developer toolbox and regex tester; processes and ports
+- Browser tab with DevTools (Network, Console, Elements) that also opens old routers new browsers refuse; 26-tool developer toolbox and regex tester; processes and ports
 - Terminal page with Termux and MegaDev shells and 15 colour themes; automations that run scripts on a schedule or event (beta)
 - 34 examples, light/dark/AMOLED themes, 16 accent colors with matching app icons, 10 animated backgrounds, phone and tablet layouts
 

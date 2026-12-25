@@ -28,7 +28,7 @@
 <header>
   <span class="eyebrow">MegaDev</span>
   <h1>Privacy Policy</h1>
-  <p>Last updated: December 1, 2026</p>
+  <p>Last updated: December 25, 2026</p>
 </header>
 <article>
 <p>MegaDev is an Android code editor that edits and runs code on your own device. It has no accounts, no ads, no analytics and no server of its own. This page explains what data the app handles and where it goes.</p>
@@ -47,7 +47,7 @@
   <li><b>Update check</b>: once a day (you can turn this off), and when you tap "Check for updates", MegaDev asks GitHub for the latest release and downloads it from GitHub if there is one.</li>
   <li><b>Built-in runtimes</b>: only when you tap Download, the runtime is downloaded from MegaDev's GitHub releases and checked before it installs.</li>
   <li><b>Python packages screen</b>: looks up package details on pypi.org when you search there.</li>
-  <li><b>Other apps by us</b>: downloads MegaShare, MegaDo or MegaDL from GitHub only when you tap Install.</li>
+  <li><b>Other apps by us</b>: downloads MegaShare, MegaDo, MegaDL or MegaTune from GitHub only when you tap Install.</li>
 </ul>
 <p>No personal data is sent with these requests. Everything else that reaches the internet happens only because you do it: pages you open in the Browser tab, requests you send with the HTTP client, pip, npm or gem installs, git pushes and pulls, and your own programs.</p>
 
@@ -56,6 +56,7 @@
   <li><b>All files access / storage</b>: to open, edit and save the folders you choose anywhere on your device.</li>
   <li><b>Run commands in Termux</b>: to run code, shells and git in Termux when you use Termux integration.</li>
   <li><b>Internet and network state</b>: for the update check, runtime downloads, the Browser tab and your own programs.</li>
+  <li><b>Local network / nearby devices</b> (Android 17 and newer): asked when you open a router or another device on your own network in the Browser tab. Android then also lets programs you run in MegaDev reach your local network. MegaDev does not scan your network.</li>
   <li><b>Notifications and foreground service</b>: to keep terminals and running programs alive in the background and show "Stop all", like Termux does.</li>
   <li><b>Install apps</b>: to install MegaDev's own updates, and the sibling apps when you tap Install.</li>
   <li><b>Automations</b> (only when you use them): start after restart, exact alarms, vibrate and Wi-Fi state, so scripts run at the time or event you chose. Location is asked only if an automation waits for a Wi-Fi network by name, because Android needs it to read the network name; MegaDev does not use or record your location.</li>
@@ -63,6 +64,7 @@
 
 <h2>Browser tab</h2>
 <p>The Browser tab works like a normal browser and keeps its history, cookies and site data on your device. You can clear them in the browser menu. Searches go to the search engine you choose (DuckDuckGo by default).</p>
+<p>Old routers and other devices on your own network often have a certificate or encryption that browsers no longer accept. MegaDev can open them after it warns you and you agree. The connection goes straight from your device to the router, and MegaDev forgets that you agreed when the app closes. When a site or router asks for a user name and password, MegaDev passes them to that site and does not save them. On such a connection, someone on the same network could read what you type.</p>
 
 <h2>Children</h2>
 <p>MegaDev is a general developer tool and is not directed at children under 13.</p>
