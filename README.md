@@ -49,7 +49,7 @@ MegaDev turns your Android phone or tablet into a place to write and run real co
 - Folders as workspace tabs, files as tabs, everything restored on restart; file tree, starred files, pinned folders
 - Syntax colours for about 50 languages; find and replace with regex, search in files, Quick Open, command palette, Go to symbol
 - Suggestions, 163 snippets, 13 file templates and Emmet; extra keys row and hardware keyboard shortcuts
-- Split view, diff, local history, format document, JSON tree, CSV table view, hex editor, code screenshots
+- Split view, diff, local history, format document (XML, HTML, CSS and JSON offline), JSON tree, CSV table view, hex editor, code screenshots
 
 **Run**
 - Run files and projects (npm scripts, Makefile, CMake, Cargo, Go) with arguments and input; errors underlined in your code

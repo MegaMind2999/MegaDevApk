@@ -20,7 +20,7 @@
 - Suggestions while typing (project words, symbols, keywords, snippets), 163 snippets in 13 languages, 13 new-file templates, Emmet for HTML/CSS/JSX/Vue/PHP.
 - Extra keys row above the soft keyboard; hardware keyboard shortcuts (Ctrl+S, Ctrl+W, Ctrl+F/H/G, Ctrl+Shift+F/O/I, Ctrl+`, F5 and more).
 - Split view, diff (with saved file or another file, copy as patch), local history of saves with restore.
-- Format document and optional format on save (Black, Prettier, clang-format through Termux or built-in Python; JSON formatted by MegaDev).
+- Format document and optional format on save (Black, Prettier, clang-format through Termux or built-in Python; JSON, XML, SVG, HTML, CSS, SCSS and Less formatted by MegaDev itself, offline).
 - JSON validation as you type and a JSON tree view; CSV/TSV coloured columns and an editable table view.
 - Compiler and runtime errors from clang/gcc, Rust and Python tracebacks underlined in the code.
 - Encodings, line endings and BOM kept; autosave and crash recovery.
